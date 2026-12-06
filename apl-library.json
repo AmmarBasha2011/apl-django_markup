@@ -1,0 +1,20 @@
+{
+  "name": "django_markup",
+  "package": "django-markup",
+  "version": "1.0.0",
+  "title": "مكتبة django_markup — مكتبة django_markup للغة APL للغة APL",
+  "description": "مكتبة django_markup للغة APL. كلمات عربية للغة APL تلف حزمة django_markup.",
+  "entry": "django_markup_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "django-markup"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "django_markup"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-django_markup"
+}
